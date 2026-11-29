@@ -1,0 +1,6 @@
+{
+  "name": "AI Pastel Bookkeeper",
+  "description": "A highly polished, elegant bookkeeping and expense tracking application styled with soft pastel colors and powered by server-side Gemini AI for natural language bookkeeping.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
